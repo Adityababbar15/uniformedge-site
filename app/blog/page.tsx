@@ -11,7 +11,7 @@ import { SITE_URL } from "@/lib/content/company";
 export const metadata: Metadata = {
   title: "Insights",
   description:
-    "Practical guidance for school management and procurement teams on uniform quality, supplier selection, and procurement planning.",
+    "Practical guidance for schools, offices, hospitals, hotels, factories and teams on uniform quality, supplier selection, briefs and reorders.",
   alternates: { canonical: `${SITE_URL}/blog/` },
 };
 
@@ -30,8 +30,8 @@ export default function BlogIndexPage() {
     <>
       <PageHero
         eyebrow="Insights"
-        title="Guidance for schools planning their uniforms"
-        description="Practical notes on quality, supplier selection, and procurement — written for the people who actually make these decisions."
+        title="Guidance for the people who buy uniforms"
+        description="Practical notes on quality, fabric, briefs and reorders for schools, offices, hospitals, hotels, factories and teams — written for the people who actually make these decisions."
       />
 
       <section className="py-16 sm:py-20">
