@@ -443,7 +443,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
-  // ── Added Dec 2026 (draft, not yet published) ──────────────────────────────
+  // ── Published 11 Dec 2026 ─────────────────────────────────────────────────
   // One post per segment beyond the school procurement cluster above. Every
   // UniformEdge-specific claim restates lib/content/sectors.ts, faqs.ts,
   // custom-tshirts.ts, parents.ts or company.ts. No prices, MOQs, GSM figures or
